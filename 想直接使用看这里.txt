@@ -1,0 +1,1 @@
+直接去build里双击:UsbCameraManager.exe(请保证您的系统是windows)
